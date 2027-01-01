@@ -19,6 +19,10 @@ The flow is still the one the post describes; the 2026 update changed what it bu
 PSWindowsUpdate is downloaded from the PowerShell Gallery on first run. Convert-WindowsImage is no longer needed.
 
 # Change Log #
+1/1/27 -
+* Merged the original project's later changes. `-variables` (from Phil Bolduc) loads a different variables file, eg.
+  `.\Factory.ps1 -variables .\FactoryVariables-personal.ps1`. Its CSV image list is left out: `$Images` does that job here,
+  and the CSV only covered Windows versions this fork no longer builds
 
 10/25/26 -
 * Windows Server 2022, Windows Server 2025 and Windows 11 only; everything older (and 32 bit) removed
