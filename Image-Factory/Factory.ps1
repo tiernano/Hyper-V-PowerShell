@@ -1,7 +1,13 @@
 #Requires -RunAsAdministrator
 #Requires -Modules Hyper-V, Dism
+param
+(
+    # Use a different variables file, eg. .\FactoryVariables-personal.ps1 (ignored by git)
+    [string]$variables = "$PSScriptRoot\FactoryVariables.ps1"
+)
+
 # Load variables from a seperate file - this when you pull down the latest factory file you can keep your paths / product keys etc...
-. "$PSScriptRoot\FactoryVariables.ps1"
+. $variables
 $startTime = get-date
 
 
